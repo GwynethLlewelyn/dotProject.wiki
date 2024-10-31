@@ -2,4 +2,4 @@
 
 We are in the process of moving documentation and other resources here.  So stay tuned.
 
-* [Module Development](Module-Development.md)
+* [Module Development](Module-Development)
