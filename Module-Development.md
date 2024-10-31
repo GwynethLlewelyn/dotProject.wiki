@@ -1,5 +1,3 @@
-# Module Development
-
 This section has been written to introduce developers to the dotProject framework and how to use it to write their own module. Bear in mind, the best way to learn about dotProject is to look at the source code as that will always be the best and most up to date resource, but this will at least hopefully point you in the right direction.
 
 If you intend to distribute your module, please adhere to the dotProject's [[Coding Standard|Coding Standards]]. For more information on how to distribute and announce your module, more information will be included at the end of this article.
